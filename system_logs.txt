@@ -1,0 +1,4 @@
+If the crystal oscillator used internally means : 
+it is used to perform microcontroller code then instead crys os connected externally but it act as internal(increament the tick)and timer0 register called as timer and if any sensor is sending signal then timer0 act as counter.(ticks)(only calculated number of ticks).
+
+external clock -> counter we can choose edge (falling / rising)
